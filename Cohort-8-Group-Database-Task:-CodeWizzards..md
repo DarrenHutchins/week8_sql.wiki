@@ -12,19 +12,24 @@ to team members.
 Mark tasks as complete on issues page, with appropriate updates.
 
 4) Additional Tasks to be completed for each table:
+
 Librarians
-- Change to include firstname & surname.
-- Add a suitable field for National Insurance number
+* Change to include firstname & surname.
+* Add a suitable field for National Insurance number
+
 Authors
-- Change to include firstname & surname.
-- Add a suitable field for hometown.
+* Change to include firstname & surname.
+* Add a suitable field for hometown.
+
 Publishers
-- Add suitable fields for website and email contact address
-- Add a suitable field for country (default ‘UK’)
+* Add suitable fields for website and email contact address
+* Add a suitable field for country (default ‘UK’)
+
 Customer
-- Change to include firstname & surname
-- Add suitable fields for date of birth
-- EXTENSION TEAM CHALLENGE add a check to confirm customer is over 18
+* Change to include firstname & surname
+* Add suitable fields for date of birth
+
+EXTENSION TEAM CHALLENGE add a check to confirm customer is over 18
 For Task 4, the INSERT statements should be updated appropriately for each table.
 
 5) Team members are to commit the above changes to the repository, overseen by scrum master
