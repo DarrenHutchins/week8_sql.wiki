@@ -8,10 +8,10 @@ Objective:
 
 
 Tasks: 
-- Draft a list of user stories for a library application: 
-  As a <type of user> 
-  I want <some goal>
-  So <some reason> 
+Draft a list of user stories for a library application: 
+As a "type of user", 
+I want "some goal", 
+So some "reason". 
 
 This collection of user stories should provide a good breadth of the 
 functionality required for a library and identify the different roles within 
